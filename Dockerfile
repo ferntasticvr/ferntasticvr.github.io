@@ -17,4 +17,4 @@ COPY --from=build /app/dist .
 
 EXPOSE 1298
 
-CMD ["deno", "run", "--allow-net", "--allow-read", "--allow-env", "./dist/server/entry.mjs"]
+CMD ["deno", "run", "--allow-net", "--allow-read", "--allow-env", "./server/entry.mjs"]
